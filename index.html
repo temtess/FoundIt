@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FoundIt — Потерянные вещи</title>
+</head>
+<body>
+
+    <h1>FoundIt</h1>
+    <p>Сервис поиска потерянных и найденных вещей</p>
+
+    <h2>Создать объявление</h2>
+
+    <form>
+        <label>Название предмета:</label>
+        <input type="text" placeholder="Например, наушники" required>
+
+        <br><br>
+
+        <label>Тип объявления:</label>
+        <select required>
+            <option value="lost">Потеряно</option>
+            <option value="found">Найдено</option>
+        </select>
+
+        <br><br>
+
+        <label>Категория:</label>
+        <select required>
+            <option>Электроника</option>
+            <option>Документы</option>
+            <option>Личные вещи</option>
+            <option>Другое</option>
+        </select>
+
+        <br><br>
+
+        <label>Дата:</label>
+        <input type="date" required>
+
+        <br><br>
+
+        <label>Место:</label>
+        <input type="text" placeholder="Например, библиотека" required>
+
+        <br><br>
+
+        <label>Описание:</label>
+        <textarea placeholder="Дополнительная информация"></textarea>
+
+        <br><br>
+
+        <button type="submit">Отправить объявление</button>
+    </form>
+
+</body>
+</html>
